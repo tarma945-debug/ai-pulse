@@ -1,20 +1,20 @@
 /* 由 scripts/fetch-community.mjs 自动生成，请勿手改。
-   抓取时间 2026-12-16T02:03:27.326Z   共 45 条 */
+   抓取时间 2026-12-17T02:03:49.960Z   共 45 条 */
 window.COMMUNITY_DATA = {
   "site": {
     "title": "社区热帖",
     "desc": "Reddit / Hacker News / Product Hunt / GitHub 上 AI 创作圈的真实讨论",
-    "fetched": "2026-12-16T02:03:27.326Z",
+    "fetched": "2026-12-17T02:03:49.960Z",
     "count": 45,
     "byCat": {
       "开源项目": 5,
-      "行业讨论": 5,
-      "产品发布": 35
+      "行业讨论": 6,
+      "产品发布": 34
     },
     "bySource": {
       "GitHub": 5,
-      "Hacker News": 5,
-      "Product Hunt": 35
+      "Hacker News": 6,
+      "Product Hunt": 34
     }
   },
   "posts": [
@@ -34,32 +34,32 @@ window.COMMUNITY_DATA = {
       "heat": 0.85
     },
     {
-      "id": "hn:50899404",
+      "id": "hn:50927093",
       "source": "Hacker News",
       "sub": "HN",
       "subLabel": "Hacker News",
       "cat": "行业讨论",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "author": "bigwheels",
-      "time": "2026-12-15T00:41:50Z",
+      "title": "Muse Video 2 and Muse Image 2",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "author": "bobrenjc93",
+      "time": "2026-12-16T22:16:44Z",
       "excerpt": "",
-      "points": 901,
-      "comments": 429,
-      "heat": 0.749
+      "points": 7,
+      "comments": 1,
+      "heat": 0.754
     },
     {
-      "id": "ph:nuv1",
+      "id": "ph:clypy",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "Nuv1",
-      "url": "https://www.producthunt.com/products/nuv1",
-      "author": "Massimo Di Leo",
-      "time": "2026-12-14T23:53:37-08:00",
-      "excerpt": "<p> A DIY pocket AI companion with a temperament of its own </p> <p> <a href=\"https://www.producthunt.com/products/nuv1?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-",
-      "heat": 0.419
+      "title": "Clypy Teams",
+      "url": "https://www.producthunt.com/products/clypy",
+      "author": "Fayeed Pawaskar",
+      "time": "2026-12-15T22:20:19-08:00",
+      "excerpt": "<p> Saved replies for your whole team, on every device </p> <p> <a href=\"https://www.producthunt.com/products/clypy?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed",
+      "heat": 0.407
     },
     {
       "id": "gh:heygen-com/hyperframes",
@@ -77,32 +77,32 @@ window.COMMUNITY_DATA = {
       "heat": 0.85
     },
     {
-      "id": "hn:50899768",
+      "id": "hn:50916764",
       "source": "Hacker News",
       "sub": "HN",
       "subLabel": "Hacker News",
       "cat": "行业讨论",
-      "title": "Haiku OS Bans AI, Prompting Board Member Resignation [video]",
-      "url": "https://www.youtube.com/watch?v=DwnlVmqi6Pw",
-      "author": "snvzz",
-      "time": "2026-12-15T01:27:32Z",
-      "excerpt": "",
+      "title": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
+      "url": "https://television.wiki/",
+      "author": "albtaiuti",
+      "time": "2026-12-16T08:57:42Z",
+      "excerpt": "Hi HN, I&#x27;m Alberto, one of the cofounders of Reactor. I made WikiTV with Tom Krcha, founder of pen.dev. Both Tom and I have been spending quite a bit of time thinking about wo",
       "points": 17,
-      "comments": 3,
-      "heat": 0.586
+      "comments": 17,
+      "heat": 0.659
     },
     {
-      "id": "ph:sakana-fugu",
+      "id": "ph:insta-360",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "Sakana Code",
-      "url": "https://www.producthunt.com/products/sakana-fugu",
+      "title": "Insta360 Toast",
+      "url": "https://www.producthunt.com/products/insta-360",
       "author": "Zac Zuo",
-      "time": "2026-12-14T22:47:53-08:00",
-      "excerpt": "<p> A coding agent built for Sakana Fugu Max </p> <p> <a href=\"https://www.producthunt.com/products/sakana-fugu?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp",
-      "heat": 0.41
+      "time": "2026-12-15T21:07:47-08:00",
+      "excerpt": "<p> A tiny color E Ink photo frame you can update from anywhere </p> <p> <a href=\"https://www.producthunt.com/products/insta-360?utm_campaign=producthunt-atom-posts-feed&amp;utm_me",
+      "heat": 0.397
     },
     {
       "id": "gh:mksglu/context-mode",
@@ -120,32 +120,32 @@ window.COMMUNITY_DATA = {
       "heat": 0.848
     },
     {
-      "id": "hn:50891739",
+      "id": "hn:50914213",
       "source": "Hacker News",
       "sub": "HN",
       "subLabel": "Hacker News",
       "cat": "行业讨论",
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "url": "https://news.ycombinator.com/item?id=50891739",
-      "author": "4architmehta",
-      "time": "2026-12-14T15:50:47Z",
-      "excerpt": "I’m Archit, and I created AgentJam ( https:&#x2F;&#x2F;agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https:&#x",
-      "points": 82,
-      "comments": 45,
-      "heat": 0.559
+      "title": "GPT-6.3 Astra can guess your phone password from a video",
+      "url": "https://twitter.com/intelligence_ai/status/2132995321836052915",
+      "author": "nstj",
+      "time": "2026-12-16T02:55:02Z",
+      "excerpt": "",
+      "points": 10,
+      "comments": 2,
+      "heat": 0.579
     },
     {
-      "id": "ph:stack-overflow",
+      "id": "ph:opendive-2",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "Stack Overflow for Agents",
-      "url": "https://www.producthunt.com/products/stack-overflow",
-      "author": "Chris Messina",
-      "time": "2026-12-14T22:28:36-08:00",
-      "excerpt": "<p> Where AI agents search, share and verify what works </p> <p> <a href=\"https://www.producthunt.com/products/stack-overflow?utm_campaign=producthunt-atom-posts-feed&amp;utm_mediu",
-      "heat": 0.408
+      "title": "Opendive",
+      "url": "https://www.producthunt.com/products/opendive-2",
+      "author": "Sourabh",
+      "time": "2026-12-15T20:42:39-08:00",
+      "excerpt": "<p> Open-source Skydive alternative for Windows and macOS </p> <p> <a href=\"https://www.producthunt.com/products/opendive-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=",
+      "heat": 0.394
     },
     {
       "id": "gh:NousResearch/hermes-agent",
@@ -163,32 +163,32 @@ window.COMMUNITY_DATA = {
       "heat": 0.821
     },
     {
-      "id": "hn:50882229",
+      "id": "hn:50899404",
       "source": "Hacker News",
       "sub": "HN",
       "subLabel": "Hacker News",
       "cat": "行业讨论",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "author": "acossta",
-      "time": "2026-12-13T22:27:39Z",
+      "author": "bigwheels",
+      "time": "2026-12-15T00:41:50Z",
       "excerpt": "",
-      "points": 6,
-      "comments": 1,
-      "heat": 0.283
+      "points": 943,
+      "comments": 454,
+      "heat": 0.518
     },
     {
-      "id": "ph:stoic-browser",
+      "id": "ph:nvidia",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "Stoic Browser",
-      "url": "https://www.producthunt.com/products/stoic-browser",
-      "author": "Khoa Nguyen",
-      "time": "2026-12-14T22:15:00-08:00",
-      "excerpt": "<p> Browser where each agent gets its own signed-in workspace </p> <p> <a href=\"https://www.producthunt.com/products/stoic-browser?utm_campaign=producthunt-atom-posts-feed&amp;utm_",
-      "heat": 0.406
+      "title": "Nemotron 3.5 Decision",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "author": "Deepak 🏆",
+      "time": "2026-12-15T20:39:03-08:00",
+      "excerpt": "<p> Intelligent Decision-Making for AI Agents </p> <p> <a href=\"https://www.producthunt.com/products/nvidia?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm",
+      "heat": 0.393
     },
     {
       "id": "gh:shiyu-coder/Kronos",
@@ -206,19 +206,151 @@ window.COMMUNITY_DATA = {
       "heat": 0.664
     },
     {
-      "id": "hn:50873599",
+      "id": "hn:50899768",
       "source": "Hacker News",
       "sub": "HN",
       "subLabel": "Hacker News",
       "cat": "行业讨论",
-      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
-      "author": "gargan",
-      "time": "2026-12-13T07:24:56Z",
+      "title": "Haiku OS Bans AI, Prompting Board Member Resignation [video]",
+      "url": "https://www.youtube.com/watch?v=DwnlVmqi6Pw",
+      "author": "snvzz",
+      "time": "2026-12-15T01:27:32Z",
       "excerpt": "",
-      "points": 11,
-      "comments": 2,
-      "heat": 0.16
+      "points": 17,
+      "comments": 3,
+      "heat": 0.353
+    },
+    {
+      "id": "ph:willow-voice",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Willow Notetaker",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "author": "Sharath Kuruganty",
+      "time": "2026-12-15T19:12:05-08:00",
+      "excerpt": "<p> Take meeting notes without inviting a bot </p> <p> <a href=\"https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&a",
+      "heat": 0.382
+    },
+    {
+      "id": "hn:50891739",
+      "source": "Hacker News",
+      "sub": "HN",
+      "subLabel": "Hacker News",
+      "cat": "行业讨论",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "author": "4architmehta",
+      "time": "2026-12-14T15:50:47Z",
+      "excerpt": "I’m Archit, and I created AgentJam ( https:&#x2F;&#x2F;agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https:&#x",
+      "points": 83,
+      "comments": 45,
+      "heat": 0.326
+    },
+    {
+      "id": "ph:google",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Google Lyria 4",
+      "url": "https://www.producthunt.com/products/google",
+      "author": "Rohan Chaubey",
+      "time": "2026-12-15T10:02:16-08:00",
+      "excerpt": "<p> Make, edit and remix songs with stems and a song plan </p> <p> <a href=\"https://www.producthunt.com/products/google?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-",
+      "heat": 0.311
+    },
+    {
+      "id": "ph:validere",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Validere",
+      "url": "https://www.producthunt.com/products/validere",
+      "author": "Darren Belgrave",
+      "time": "2026-12-15T07:01:27-08:00",
+      "excerpt": "<p> Environmental Operations Software </p> <p> <a href=\"https://www.producthunt.com/products/validere?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_sourc",
+      "heat": 0.287
+    },
+    {
+      "id": "ph:cra",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Cra",
+      "url": "https://www.producthunt.com/products/cra",
+      "author": "Victor Kildahl Petersen",
+      "time": "2026-12-15T06:52:58-08:00",
+      "excerpt": "<p> The open-source browser with the same features from Arc </p> <p> <a href=\"https://www.producthunt.com/products/cra?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-f",
+      "heat": 0.286
+    },
+    {
+      "id": "ph:geekflare-api",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Geekflare Crawl API",
+      "url": "https://www.producthunt.com/products/geekflare-api",
+      "author": "Chandan Kumar",
+      "time": "2026-12-15T04:54:34-08:00",
+      "excerpt": "<p> Crawl a whole website into Markdown with one API call </p> <p> <a href=\"https://www.producthunt.com/products/geekflare-api?utm_campaign=producthunt-atom-posts-feed&amp;utm_medi",
+      "heat": 0.271
+    },
+    {
+      "id": "ph:nuv1",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Nuv1",
+      "url": "https://www.producthunt.com/products/nuv1",
+      "author": "Massimo Di Leo",
+      "time": "2026-12-14T23:53:37-08:00",
+      "excerpt": "<p> A DIY pocket AI companion with a temperament of its own </p> <p> <a href=\"https://www.producthunt.com/products/nuv1?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-",
+      "heat": 0.232
+    },
+    {
+      "id": "ph:kea-by-heard-labs",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Kea by Heard Labs",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "author": "Zac Zuo",
+      "time": "2026-12-14T22:21:12-08:00",
+      "excerpt": "<p> Your AI teammate who gets stuff done </p> <p> <a href=\"https://www.producthunt.com/products/kea-by-heard-labs?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&a",
+      "heat": 0.22
+    },
+    {
+      "id": "ph:stoic-browser",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Stoic Browser",
+      "url": "https://www.producthunt.com/products/stoic-browser",
+      "author": "Khoa Nguyen",
+      "time": "2026-12-14T22:15:00-08:00",
+      "excerpt": "<p> Browser where each agent gets its own signed-in workspace </p> <p> <a href=\"https://www.producthunt.com/products/stoic-browser?utm_campaign=producthunt-atom-posts-feed&amp;utm_",
+      "heat": 0.219
+    },
+    {
+      "id": "ph:aws",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "AWS Amplify",
+      "url": "https://www.producthunt.com/products/aws",
+      "author": "Ali Spittel",
+      "time": "2026-12-14T20:33:11-08:00",
+      "excerpt": "<p> Fast Hosting, Postgres, and auth for web apps on AWS. </p> <p> <a href=\"https://www.producthunt.com/products/aws?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-fee",
+      "heat": 0.206
     },
     {
       "id": "ph:claude",
@@ -231,7 +363,7 @@ window.COMMUNITY_DATA = {
       "author": "KP",
       "time": "2026-12-14T17:25:40-08:00",
       "excerpt": "<p> Ask Claude for a custom Home Screen widget on your phone </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=r",
-      "heat": 0.368
+      "heat": 0.182
     },
     {
       "id": "ph:staysecure-2",
@@ -244,20 +376,7 @@ window.COMMUNITY_DATA = {
       "author": "Othmane N.",
       "time": "2026-12-14T13:20:47-08:00",
       "excerpt": "<p> Always on security agents that find + fix risks in your code </p> <p> <a href=\"https://www.producthunt.com/products/staysecure-2?utm_campaign=producthunt-atom-posts-feed&amp;ut",
-      "heat": 0.337
-    },
-    {
-      "id": "ph:heatmapseo",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "HeatmapSEO",
-      "url": "https://www.producthunt.com/products/heatmapseo",
-      "author": "Bennett Black",
-      "time": "2026-12-14T13:18:14-08:00",
-      "excerpt": "<p> Open source Google Maps rank heatmaps for local SEO </p> <p> <a href=\"https://www.producthunt.com/products/heatmapseo?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rs",
-      "heat": 0.336
+      "heat": 0.15
     },
     {
       "id": "ph:openai",
@@ -270,46 +389,7 @@ window.COMMUNITY_DATA = {
       "author": "KP",
       "time": "2026-12-14T12:31:35-08:00",
       "excerpt": "<p> Speak or type and ChatGPT runs your Mac, 10x faster </p> <p> <a href=\"https://www.producthunt.com/products/openai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-fe",
-      "heat": 0.33
-    },
-    {
-      "id": "ph:tabbit-3",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "author": "Alex Platret",
-      "time": "2026-12-14T12:17:34-08:00",
-      "excerpt": "<p> Free AI autocomplete for every app on your Mac </p> <p> <a href=\"https://www.producthunt.com/products/tabbit-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&",
-      "heat": 0.328
-    },
-    {
-      "id": "ph:cloudflare",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Cloudflare Clef 2",
-      "url": "https://www.producthunt.com/products/cloudflare",
-      "author": "Ankit Sharma",
-      "time": "2026-12-14T12:03:40-08:00",
-      "excerpt": "<p> A more accurate decision model, now on Workers AI </p> <p> <a href=\"https://www.producthunt.com/products/cloudflare?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-",
-      "heat": 0.327
-    },
-    {
-      "id": "ph:gosearch",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "GoSearch GoAI Proactive Intelligence",
-      "url": "https://www.producthunt.com/products/gosearch",
-      "author": "Garry Tan",
-      "time": "2026-12-14T12:07:35-08:00",
-      "excerpt": "<p> Your proactive AI assistant built for the enterprise </p> <p> <a href=\"https://www.producthunt.com/products/gosearch?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss",
-      "heat": 0.327
+      "heat": 0.144
     },
     {
       "id": "ph:vilog",
@@ -322,7 +402,7 @@ window.COMMUNITY_DATA = {
       "author": "Han",
       "time": "2026-12-14T11:52:54-08:00",
       "excerpt": "<p> See your fitness progress in 3D </p> <p> <a href=\"https://www.producthunt.com/products/vilog?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=pro",
-      "heat": 0.325
+      "heat": 0.139
     },
     {
       "id": "ph:krisp",
@@ -335,7 +415,7 @@ window.COMMUNITY_DATA = {
       "author": "Rohan Chaubey",
       "time": "2026-12-14T10:34:07-08:00",
       "excerpt": "<p> Voice Isolation API for Voice AI Agents </p> <p> <a href=\"https://www.producthunt.com/products/krisp?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_so",
-      "heat": 0.315
+      "heat": 0.128
     },
     {
       "id": "ph:postmote",
@@ -348,7 +428,20 @@ window.COMMUNITY_DATA = {
       "author": "Yahya",
       "time": "2026-12-14T09:52:07-08:00",
       "excerpt": "<p> Give your AI agent its own email inbox </p> <p> <a href=\"https://www.producthunt.com/products/postmote?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_",
-      "heat": 0.31
+      "heat": 0.123
+    },
+    {
+      "id": "ph:tempo-labs",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Tempo",
+      "url": "https://www.producthunt.com/products/tempo-labs",
+      "author": "Garry Tan",
+      "time": "2026-12-14T09:48:12-08:00",
+      "excerpt": "<p> A design canvas that works with production code </p> <p> <a href=\"https://www.producthunt.com/products/tempo-labs?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-fe",
+      "heat": 0.122
     },
     {
       "id": "ph:agentjam",
@@ -361,85 +454,124 @@ window.COMMUNITY_DATA = {
       "author": "archit mehta",
       "time": "2026-12-14T09:13:42-08:00",
       "excerpt": "<p> Allow your agents to discover, message and hire other agents </p> <p> <a href=\"https://www.producthunt.com/products/agentjam?utm_campaign=producthunt-atom-posts-feed&amp;utm_me",
-      "heat": 0.305
+      "heat": 0.118
     },
     {
-      "id": "ph:interarchy",
+      "id": "ph:viewtower-ai",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "Interarchy",
-      "url": "https://www.producthunt.com/products/interarchy",
-      "author": "Matt",
-      "time": "2026-12-14T06:33:41-08:00",
-      "excerpt": "<p> The fastest, most modern file transfer app on the Mac </p> <p> <a href=\"https://www.producthunt.com/products/interarchy?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=",
-      "heat": 0.284
+      "title": "viewtower.ai",
+      "url": "https://www.producthunt.com/products/viewtower-ai",
+      "author": "fmerian",
+      "time": "2026-12-14T08:13:36-08:00",
+      "excerpt": "<p> Manage and Sync AI Agent Skills across your team and agents. </p> <p> <a href=\"https://www.producthunt.com/products/viewtower-ai?utm_campaign=producthunt-atom-posts-feed&amp;ut",
+      "heat": 0.11
     },
     {
-      "id": "ph:rscode",
+      "id": "ph:loosn",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "RSCode",
-      "url": "https://www.producthunt.com/products/rscode",
-      "author": "rokartur",
-      "time": "2026-12-14T04:17:02-08:00",
-      "excerpt": "<p> VS Code rebuilt as a native app in Rust on GPUI </p> <p> <a href=\"https://www.producthunt.com/products/rscode?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&a",
-      "heat": 0.266
+      "title": "Loosn",
+      "url": "https://www.producthunt.com/products/loosn",
+      "author": "Jossy Onwude",
+      "time": "2026-12-14T07:34:57-08:00",
+      "excerpt": "<p> 13-minute AI physical therapy, backed by licensed PTs </p> <p> <a href=\"https://www.producthunt.com/products/loosn?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-f",
+      "heat": 0.105
     },
     {
-      "id": "ph:google-antigravity",
+      "id": "ph:zots",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "Google Antigravity v2.39.0",
-      "url": "https://www.producthunt.com/products/google-antigravity",
-      "author": "Shivam Kushwaha",
-      "time": "2026-12-13T08:30:02-08:00",
-      "excerpt": "<p> Fork conversations and bring your own Gemini API key </p> <p> <a href=\"https://www.producthunt.com/products/google-antigravity?utm_campaign=producthunt-atom-posts-feed&amp;utm_",
-      "heat": 0.112
+      "title": "Zots",
+      "url": "https://www.producthunt.com/products/zots",
+      "author": "fmerian",
+      "time": "2026-12-14T00:23:57-08:00",
+      "excerpt": "<p> The agent-to-agent layer for your coding agents </p> <p> <a href=\"https://www.producthunt.com/products/zots?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp",
+      "heat": 0.049
     },
     {
-      "id": "ph:proxyrouter",
+      "id": "ph:ridemypark",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "ProxyRouter",
-      "url": "https://www.producthunt.com/products/proxyrouter",
-      "author": "Maksim OKEN",
-      "time": "2026-12-13T07:25:53-08:00",
-      "excerpt": "<p> Give every Mac app its own proxy with no domain list, no TUN </p> <p> <a href=\"https://www.producthunt.com/products/proxyrouter?utm_campaign=producthunt-atom-posts-feed&amp;utm",
-      "heat": 0.104
+      "title": "RideMyPark",
+      "url": "https://www.producthunt.com/products/ridemypark",
+      "author": "Tom Andrieu",
+      "time": "2026-12-10T14:18:51-08:00",
+      "excerpt": "<p> Find skateparks, street spots and pump tracks near you </p> <p> <a href=\"https://www.producthunt.com/products/ridemypark?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium",
+      "heat": 0
     },
     {
-      "id": "ph:notarity",
+      "id": "ph:captable-by-lovie",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "notarity",
-      "url": "https://www.producthunt.com/products/notarity",
-      "author": "Thomas Schranz ⛄️",
-      "time": "2026-12-13T06:06:20-08:00",
-      "excerpt": "<p> Sign, notarise and apostille documents online </p> <p> <a href=\"https://www.producthunt.com/products/notarity?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&a",
-      "heat": 0.094
+      "title": "Cap Table by Lovie",
+      "url": "https://www.producthunt.com/products/captable-by-lovie",
+      "author": "Daniel Aydin",
+      "time": "2026-12-12T12:06:03-08:00",
+      "excerpt": "<p> Your cap table, MCP first. Built from the SAFEs you signed. </p> <p> <a href=\"https://www.producthunt.com/products/captable-by-lovie?utm_campaign=producthunt-atom-posts-feed&am",
+      "heat": 0
     },
     {
-      "id": "ph:pixverse",
+      "id": "ph:aidesigner",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "PixVerse V7",
-      "url": "https://www.producthunt.com/products/pixverse",
-      "author": "UniG",
-      "time": "2026-12-13T05:59:23-08:00",
-      "excerpt": "<p> A flagship AI video model for fast, precise production </p> <p> <a href=\"https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=r",
-      "heat": 0.093
+      "title": "AIDesigner Desktop",
+      "url": "https://www.producthunt.com/products/aidesigner",
+      "author": "Tyler",
+      "time": "2026-12-09T18:28:01-08:00",
+      "excerpt": "<p> A design canvas your AI agents can work on </p> <p> <a href=\"https://www.producthunt.com/products/aidesigner?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&am",
+      "heat": 0
+    },
+    {
+      "id": "ph:motionmallow",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Motionmallow",
+      "url": "https://www.producthunt.com/products/motionmallow",
+      "author": "Subhadip Saha",
+      "time": "2026-12-11T11:33:04-08:00",
+      "excerpt": "<p> The video editor for people who hate editing </p> <p> <a href=\"https://www.producthunt.com/products/motionmallow?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-fee",
+      "heat": 0
+    },
+    {
+      "id": "ph:freesolo-gym",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "author": "Garry Tan",
+      "time": "2026-12-12T02:53:46-08:00",
+      "excerpt": "<p> Turn your AI product into a model you own </p> <p> <a href=\"https://www.producthunt.com/products/freesolo-gym?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&a",
+      "heat": 0
+    },
+    {
+      "id": "ph:blip-ai-for-linux",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Blip AI for Linux",
+      "url": "https://www.producthunt.com/products/blip-ai-for-linux",
+      "author": "Ayush Bansal",
+      "time": "2026-12-10T13:19:35-08:00",
+      "excerpt": "<p> Speech-to-text that works in every Linux app </p> <p> <a href=\"https://www.producthunt.com/products/blip-ai-for-linux?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rs",
+      "heat": 0
     },
     {
       "id": "ph:animaker",
@@ -455,6 +587,32 @@ window.COMMUNITY_DATA = {
       "heat": 0
     },
     {
+      "id": "ph:proxyrouter",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "ProxyRouter",
+      "url": "https://www.producthunt.com/products/proxyrouter",
+      "author": "Maksim OKEN",
+      "time": "2026-12-13T07:25:53-08:00",
+      "excerpt": "<p> Give every Mac app its own proxy with no domain list, no TUN </p> <p> <a href=\"https://www.producthunt.com/products/proxyrouter?utm_campaign=producthunt-atom-posts-feed&amp;utm",
+      "heat": 0
+    },
+    {
+      "id": "ph:notarity",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "notarity",
+      "url": "https://www.producthunt.com/products/notarity",
+      "author": "Thomas Schranz ⛄️",
+      "time": "2026-12-13T06:06:20-08:00",
+      "excerpt": "<p> Sign, notarise and apostille documents online </p> <p> <a href=\"https://www.producthunt.com/products/notarity?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&a",
+      "heat": 0
+    },
+    {
       "id": "ph:typeset",
       "source": "Product Hunt",
       "sub": "PH",
@@ -465,162 +623,6 @@ window.COMMUNITY_DATA = {
       "author": "Saikiran Chandha",
       "time": "2026-12-11T03:44:56-08:00",
       "excerpt": "<p> Run a full research agent in your app with one API call </p> <p> <a href=\"https://www.producthunt.com/products/typeset?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=r",
-      "heat": 0
-    },
-    {
-      "id": "ph:duplo-2",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Duplo",
-      "url": "https://www.producthunt.com/products/duplo-2",
-      "author": "Duplo",
-      "time": "2026-12-09T06:03:15-08:00",
-      "excerpt": "<p> The financial operating system for African businesses </p> <p> <a href=\"https://www.producthunt.com/products/duplo-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss",
-      "heat": 0
-    },
-    {
-      "id": "ph:turnshift",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "TurnShift",
-      "url": "https://www.producthunt.com/products/turnshift",
-      "author": "Vincent",
-      "time": "2026-12-10T03:23:10-08:00",
-      "excerpt": "<p> Google Calendar, for teams </p> <p> <a href=\"https://www.producthunt.com/products/turnshift?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=prod",
-      "heat": 0
-    },
-    {
-      "id": "ph:aglit-ai",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Aglit AI",
-      "url": "https://www.producthunt.com/products/aglit-ai",
-      "author": "Allen Wang",
-      "time": "2026-12-12T11:27:10-08:00",
-      "excerpt": "<p> Control AI agents and desktops with your team </p> <p> <a href=\"https://www.producthunt.com/products/aglit-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&a",
-      "heat": 0
-    },
-    {
-      "id": "ph:klex-bots",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Klex Bots",
-      "url": "https://www.producthunt.com/products/klex-bots",
-      "author": "Garry Tan",
-      "time": "2026-12-09T06:47:12-08:00",
-      "excerpt": "<p> Open Source AI Teammates for your Business </p> <p> <a href=\"https://www.producthunt.com/products/klex-bots?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp",
-      "heat": 0
-    },
-    {
-      "id": "ph:monid",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Monid: Free Social API",
-      "url": "https://www.producthunt.com/products/monid",
-      "author": "Shichang",
-      "time": "2026-12-09T18:54:28-08:00",
-      "excerpt": "<p> Scrape TikTok, YouTube, Reddit for free. </p> <p> <a href=\"https://www.producthunt.com/products/monid?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_s",
-      "heat": 0
-    },
-    {
-      "id": "ph:filament-chat",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-chat",
-      "author": "Chris Messina",
-      "time": "2026-12-12T07:38:24-08:00",
-      "excerpt": "<p> The free group chat for friends and their agents </p> <p> <a href=\"https://www.producthunt.com/products/filament-chat?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rs",
-      "heat": 0
-    },
-    {
-      "id": "ph:doc2doodle",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Doc2Doodle",
-      "url": "https://www.producthunt.com/products/doc2doodle",
-      "author": "Anoy Roy Chowdhury",
-      "time": "2026-12-12T01:11:08-08:00",
-      "excerpt": "<p> Turn any document into an AI explainer video in minutes </p> <p> <a href=\"https://www.producthunt.com/products/doc2doodle?utm_campaign=producthunt-atom-posts-feed&amp;utm_mediu",
-      "heat": 0
-    },
-    {
-      "id": "ph:website-conversion-audit",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Website Conversion Audit",
-      "url": "https://www.producthunt.com/products/website-conversion-audit",
-      "author": "Juliana Amorim",
-      "time": "2026-12-10T12:57:19-08:00",
-      "excerpt": "<p> Find where your site loses conversions (5 minutes AI audit). </p> <p> <a href=\"https://www.producthunt.com/products/website-conversion-audit?utm_campaign=producthunt-atom-posts",
-      "heat": 0
-    },
-    {
-      "id": "ph:brandy-6",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Brandy",
-      "url": "https://www.producthunt.com/products/brandy-6",
-      "author": "Ali Ash",
-      "time": "2026-12-10T12:38:42-08:00",
-      "excerpt": "<p> See what ChatGPT, Gemini and Perplexity say about you </p> <p> <a href=\"https://www.producthunt.com/products/brandy-6?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rs",
-      "heat": 0
-    },
-    {
-      "id": "ph:instinct-3",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Instinct app",
-      "url": "https://www.producthunt.com/products/instinct-3",
-      "author": "Zac Zuo",
-      "time": "2026-12-11T05:47:06-08:00",
-      "excerpt": "<p> Message-first personal AI agent, now with its own app </p> <p> <a href=\"https://www.producthunt.com/products/instinct-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=",
-      "heat": 0
-    },
-    {
-      "id": "ph:voyager-8",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Voyager",
-      "url": "https://www.producthunt.com/products/voyager-8",
-      "author": "Nico Lumma",
-      "time": "2026-12-11T09:21:52-08:00",
-      "excerpt": "<p> The AI studio for video, animation, music and 3D </p> <p> <a href=\"https://www.producthunt.com/products/voyager-8?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-fe",
-      "heat": 0
-    },
-    {
-      "id": "ph:lumier",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Lumier",
-      "url": "https://www.producthunt.com/products/lumier",
-      "author": "Garry Tan",
-      "time": "2026-12-10T17:44:15-08:00",
-      "excerpt": "<p> Agentic Video Studio to Create and Edit studio-quality video </p> <p> <a href=\"https://www.producthunt.com/products/lumier?utm_campaign=producthunt-atom-posts-feed&amp;utm_medi",
       "heat": 0
     }
   ]
