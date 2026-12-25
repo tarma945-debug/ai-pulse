@@ -1,20 +1,20 @@
 /* 由 scripts/fetch-community.mjs 自动生成，请勿手改。
-   抓取时间 2026-12-24T02:05:04.955Z   共 53 条 */
+   抓取时间 2026-12-25T02:05:00.582Z   共 55 条 */
 window.COMMUNITY_DATA = {
   "site": {
     "title": "社区热帖",
     "desc": "Reddit / Hacker News / Product Hunt / GitHub 上 AI 创作圈的真实讨论",
-    "fetched": "2026-12-24T02:05:04.955Z",
-    "count": 53,
+    "fetched": "2026-12-25T02:05:00.582Z",
+    "count": 55,
     "byCat": {
-      "开源项目": 9,
-      "行业讨论": 7,
-      "产品发布": 37
+      "开源项目": 12,
+      "产品发布": 42,
+      "行业讨论": 1
     },
     "bySource": {
-      "GitHub": 9,
-      "Hacker News": 7,
-      "Product Hunt": 37
+      "GitHub": 12,
+      "Product Hunt": 42,
+      "Hacker News": 1
     }
   },
   "posts": [
@@ -27,11 +27,24 @@ window.COMMUNITY_DATA = {
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "author": "nextlevelbuilder",
-      "time": "2026-12-24T02:00:11.375Z",
+      "time": "2026-12-25T02:00:08.874Z",
       "excerpt": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "points": 1249,
+      "points": 1251,
       "meta": "Python",
       "heat": 0.85
+    },
+    {
+      "id": "ph:skylight-5",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Skylight",
+      "url": "https://www.producthunt.com/products/skylight-5",
+      "author": "Prom Sereyreaksa",
+      "time": "2026-12-23T19:10:34-08:00",
+      "excerpt": "<p> The best open source dynamic island for Windows, Mac & Linux </p> <p> <a href=\"https://www.producthunt.com/products/skylight-5?utm_campaign=producthunt-atom-posts-feed&amp;utm_",
+      "heat": 0.382
     },
     {
       "id": "hn:51012130",
@@ -46,7 +59,302 @@ window.COMMUNITY_DATA = {
       "excerpt": "",
       "points": 7,
       "comments": 0,
-      "heat": 0.495
+      "heat": 0.262
+    },
+    {
+      "id": "gh:NVIDIA/NOCA",
+      "source": "GitHub",
+      "sub": "GH",
+      "subLabel": "GitHub Trending",
+      "cat": "开源项目",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "author": "NVIDIA",
+      "time": "2026-12-25T02:00:08.878Z",
+      "excerpt": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "points": 1669,
+      "meta": "Python",
+      "heat": 0.85
+    },
+    {
+      "id": "ph:plainreq",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "PlainReq",
+      "url": "https://www.producthunt.com/products/plainreq",
+      "author": "Suhwan Kim",
+      "time": "2026-12-23T17:44:01-08:00",
+      "excerpt": "<p> Local Git-native .http API client for VS Code & Cursor </p> <p> <a href=\"https://www.producthunt.com/products/plainreq?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=r",
+      "heat": 0.371
+    },
+    {
+      "id": "gh:google-gemini/demolab",
+      "source": "GitHub",
+      "sub": "GH",
+      "subLabel": "GitHub Trending",
+      "cat": "开源项目",
+      "title": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "author": "google-gemini",
+      "time": "2026-12-25T02:00:08.878Z",
+      "excerpt": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "points": 560,
+      "meta": "JavaScript",
+      "heat": 0.808
+    },
+    {
+      "id": "ph:fastdive",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Fastdive",
+      "url": "https://www.producthunt.com/products/fastdive",
+      "author": "Anish Kr Singh",
+      "time": "2026-12-23T12:16:52-08:00",
+      "excerpt": "<p> Talk to your Mac: it sees your screen and does the work </p> <p> <a href=\"https://www.producthunt.com/products/fastdive?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=",
+      "heat": 0.328
+    },
+    {
+      "id": "gh:hacksider/Deep-Live-Cam",
+      "source": "GitHub",
+      "sub": "GH",
+      "subLabel": "GitHub Trending",
+      "cat": "开源项目",
+      "title": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "author": "hacksider",
+      "time": "2026-12-25T02:00:08.879Z",
+      "excerpt": "real time face swap and one-click video deepfake with only a single image",
+      "points": 450,
+      "meta": "Python",
+      "heat": 0.792
+    },
+    {
+      "id": "ph:clips-collect",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Clips Collect",
+      "url": "https://www.producthunt.com/products/clips-collect",
+      "author": "Cenk Gören",
+      "time": "2026-12-23T12:02:40-08:00",
+      "excerpt": "<p> Chord diagrams that sync to your guitar videos </p> <p> <a href=\"https://www.producthunt.com/products/clips-collect?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-",
+      "heat": 0.326
+    },
+    {
+      "id": "gh:alibaba/open-code-review",
+      "source": "GitHub",
+      "sub": "GH",
+      "subLabel": "GitHub Trending",
+      "cat": "开源项目",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "author": "alibaba",
+      "time": "2026-12-25T02:00:08.879Z",
+      "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-la",
+      "points": 444,
+      "meta": "Go",
+      "heat": 0.791
+    },
+    {
+      "id": "ph:dji-live-bridge",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Stream My Drone",
+      "url": "https://www.producthunt.com/products/dji-live-bridge",
+      "author": "Taner Özel",
+      "time": "2026-12-23T10:16:17-08:00",
+      "excerpt": "<p> Live stream your DJI drone from your phone, no computer </p> <p> <a href=\"https://www.producthunt.com/products/dji-live-bridge?utm_campaign=producthunt-atom-posts-feed&amp;utm_",
+      "heat": 0.313
+    },
+    {
+      "id": "gh:earendil-works/pi",
+      "source": "GitHub",
+      "sub": "GH",
+      "subLabel": "GitHub Trending",
+      "cat": "开源项目",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "author": "earendil-works",
+      "time": "2026-12-25T02:00:08.879Z",
+      "excerpt": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "points": 422,
+      "meta": "TypeScript",
+      "heat": 0.788
+    },
+    {
+      "id": "ph:railway-2",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Railway Express",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "author": "Nico Lumma",
+      "time": "2026-12-23T10:20:09-08:00",
+      "excerpt": "<p> Give every coding agent its own copy of your cloud stack </p> <p> <a href=\"https://www.producthunt.com/products/railway-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_mediu",
+      "heat": 0.313
+    },
+    {
+      "id": "gh:anthropics/skills",
+      "source": "GitHub",
+      "sub": "GH",
+      "subLabel": "GitHub Trending",
+      "cat": "开源项目",
+      "title": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "time": "2026-12-25T02:00:08.880Z",
+      "excerpt": "Public repository for Agent Skills",
+      "points": 414,
+      "meta": "Python",
+      "heat": 0.786
+    },
+    {
+      "id": "ph:n8n-io",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "n8n Werk",
+      "url": "https://www.producthunt.com/products/n8n-io",
+      "author": "Nico Lumma",
+      "time": "2026-12-23T10:21:45-08:00",
+      "excerpt": "<p> Run coding agents and bots in one open-source workspace </p> <p> <a href=\"https://www.producthunt.com/products/n8n-io?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rs",
+      "heat": 0.313
+    },
+    {
+      "id": "gh:fastrepl/anarlog",
+      "source": "GitHub",
+      "sub": "GH",
+      "subLabel": "GitHub Trending",
+      "cat": "开源项目",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "author": "fastrepl",
+      "time": "2026-12-25T02:00:08.880Z",
+      "excerpt": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "points": 373,
+      "meta": "Rust",
+      "heat": 0.779
+    },
+    {
+      "id": "ph:flights-by-the-weather-channel",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Flights by The Weather Channel",
+      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+      "author": "Nicholas Brazil",
+      "time": "2026-12-23T10:15:22-08:00",
+      "excerpt": "<p> Know why your flight is late, not only that it is </p> <p> <a href=\"https://www.producthunt.com/products/flights-by-the-weather-channel?utm_campaign=producthunt-atom-posts-feed",
+      "heat": 0.312
+    },
+    {
+      "id": "gh:Thysrael/Horizon",
+      "source": "GitHub",
+      "sub": "GH",
+      "subLabel": "GitHub Trending",
+      "cat": "开源项目",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "author": "Thysrael",
+      "time": "2026-12-25T02:00:08.881Z",
+      "excerpt": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "points": 361,
+      "meta": "Python",
+      "heat": 0.776
+    },
+    {
+      "id": "ph:roblox",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Roblox Build",
+      "url": "https://www.producthunt.com/products/roblox",
+      "author": "Chris Messina",
+      "time": "2026-12-23T09:44:23-08:00",
+      "excerpt": "<p> Describe a game and Roblox builds it, right on your phone </p> <p> <a href=\"https://www.producthunt.com/products/roblox?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=",
+      "heat": 0.308
+    },
+    {
+      "id": "gh:google/skills",
+      "source": "GitHub",
+      "sub": "GH",
+      "subLabel": "GitHub Trending",
+      "cat": "开源项目",
+      "title": "google/skills",
+      "url": "https://github.com/google/skills",
+      "author": "google",
+      "time": "2026-12-25T02:00:08.878Z",
+      "excerpt": "Agent Skills for Google products and technologies",
+      "points": 267,
+      "meta": "Python",
+      "heat": 0.755
+    },
+    {
+      "id": "ph:21st-dev-the-npm-for-design-engineers",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "21st",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "author": "Serafim",
+      "time": "2026-12-23T09:39:21-08:00",
+      "excerpt": "<p> Teach your coding agent your design taste </p> <p> <a href=\"https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers?utm_campaign=producthunt-atom-posts-feed&",
+      "heat": 0.308
+    },
+    {
+      "id": "gh:pydantic/monty",
+      "source": "GitHub",
+      "sub": "GH",
+      "subLabel": "GitHub Trending",
+      "cat": "开源项目",
+      "title": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "author": "pydantic",
+      "time": "2026-12-25T02:00:08.881Z",
+      "excerpt": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "points": 118,
+      "meta": "Rust",
+      "heat": 0.696
+    },
+    {
+      "id": "ph:opensurgery",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "OpenSurgery",
+      "url": "https://www.producthunt.com/products/opensurgery",
+      "author": "Samar Ali Hussain",
+      "time": "2026-12-23T05:19:59-08:00",
+      "excerpt": "<p> Take over a simulated gallbladder operation in your browser </p> <p> <a href=\"https://www.producthunt.com/products/opensurgery?utm_campaign=producthunt-atom-posts-feed&amp;utm_",
+      "heat": 0.274
+    },
+    {
+      "id": "gh:BerriAI/litellm",
+      "source": "GitHub",
+      "sub": "GH",
+      "subLabel": "GitHub Trending",
+      "cat": "开源项目",
+      "title": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "author": "BerriAI",
+      "time": "2026-12-25T02:00:08.880Z",
+      "excerpt": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azu",
+      "points": 75,
+      "meta": "Python",
+      "heat": 0.663
     },
     {
       "id": "ph:lelu-ai",
@@ -59,37 +367,33 @@ window.COMMUNITY_DATA = {
       "author": "Abenezer",
       "time": "2026-12-22T22:23:35-08:00",
       "excerpt": "<p> Guardrails for Claude Code, Codex and AI Agents </p> <p> <a href=\"https://www.producthunt.com/products/lelu-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&",
-      "heat": 0.407
+      "heat": 0.22
     },
     {
-      "id": "gh:NVIDIA/NOCA",
-      "source": "GitHub",
-      "sub": "GH",
-      "subLabel": "GitHub Trending",
-      "cat": "开源项目",
-      "title": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "author": "NVIDIA",
-      "time": "2026-12-24T02:00:11.376Z",
-      "excerpt": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "points": 2957,
-      "meta": "Python",
-      "heat": 0.85
+      "id": "ph:openai",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "ChatGPT Dot for Meetings",
+      "url": "https://www.producthunt.com/products/openai",
+      "author": "Shivam👾",
+      "time": "2026-12-22T21:49:32-08:00",
+      "excerpt": "<p> An AI meeting assistant that acts on your next steps </p> <p> <a href=\"https://www.producthunt.com/products/openai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-f",
+      "heat": 0.216
     },
     {
-      "id": "hn:50996897",
-      "source": "Hacker News",
-      "sub": "HN",
-      "subLabel": "Hacker News",
-      "cat": "行业讨论",
-      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-      "author": "Bender",
-      "time": "2026-12-21T20:35:49Z",
-      "excerpt": "",
-      "points": 53,
-      "comments": 3,
-      "heat": 0.353
+      "id": "ph:prismfold",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Prismfold",
+      "url": "https://www.producthunt.com/products/prismfold",
+      "author": "Kenan Atmaca",
+      "time": "2026-12-22T21:20:00-08:00",
+      "excerpt": "<p> A kaleidoscope camera you play by folding your iPhone </p> <p> <a href=\"https://www.producthunt.com/products/prismfold?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=r",
+      "heat": 0.212
     },
     {
       "id": "ph:osaurus",
@@ -102,37 +406,7 @@ window.COMMUNITY_DATA = {
       "author": "Chris Messina",
       "time": "2026-12-22T19:26:03-08:00",
       "excerpt": "<p> Call your agents running locally and have them call you back </p> <p> <a href=\"https://www.producthunt.com/products/osaurus?utm_campaign=producthunt-atom-posts-feed&amp;utm_med",
-      "heat": 0.384
-    },
-    {
-      "id": "gh:ruvnet/RuView",
-      "source": "GitHub",
-      "sub": "GH",
-      "subLabel": "GitHub Trending",
-      "cat": "开源项目",
-      "title": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "author": "ruvnet",
-      "time": "2026-12-24T02:00:11.375Z",
-      "excerpt": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "points": 649,
-      "meta": "Rust",
-      "heat": 0.819
-    },
-    {
-      "id": "hn:50987861",
-      "source": "Hacker News",
-      "sub": "HN",
-      "subLabel": "Hacker News",
-      "cat": "行业讨论",
-      "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
-      "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
-      "author": "xbmcuser",
-      "time": "2026-12-21T09:02:41Z",
-      "excerpt": "",
-      "points": 180,
-      "comments": 121,
-      "heat": 0.293
+      "heat": 0.197
     },
     {
       "id": "ph:snugward",
@@ -145,80 +419,7 @@ window.COMMUNITY_DATA = {
       "author": "Rushabh Yeole",
       "time": "2026-12-22T18:41:06-08:00",
       "excerpt": "<p> Find leaked API keys on your Mac and clear out the junk </p> <p> <a href=\"https://www.producthunt.com/products/snugward?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=",
-      "heat": 0.378
-    },
-    {
-      "id": "gh:earendil-works/pi",
-      "source": "GitHub",
-      "sub": "GH",
-      "subLabel": "GitHub Trending",
-      "cat": "开源项目",
-      "title": "earendil-works/pi",
-      "url": "https://github.com/earendil-works/pi",
-      "author": "earendil-works",
-      "time": "2026-12-24T02:00:11.376Z",
-      "excerpt": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "points": 526,
-      "meta": "TypeScript",
-      "heat": 0.804
-    },
-    {
-      "id": "hn:50997809",
-      "source": "Hacker News",
-      "sub": "HN",
-      "subLabel": "Hacker News",
-      "cat": "行业讨论",
-      "title": "\"Peter Thiel Called Me Traitor\" Google Whistleblower Warns Vatican on AI Fallout [video]",
-      "url": "https://www.youtube.com/watch?v=nn8Q_YWeIYM",
-      "author": "Bender",
-      "time": "2026-12-21T21:37:27Z",
-      "excerpt": "",
-      "points": 6,
-      "comments": 0,
-      "heat": 0.274
-    },
-    {
-      "id": "ph:devin-by-cognition",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Devin for iPhone and iPad",
-      "url": "https://www.producthunt.com/products/devin-by-cognition",
-      "author": "Nico Lumma",
-      "time": "2026-12-22T13:58:12-08:00",
-      "excerpt": "<p> Start, steer and merge coding agent work from your phone </p> <p> <a href=\"https://www.producthunt.com/products/devin-by-cognition?utm_campaign=producthunt-atom-posts-feed&amp;",
-      "heat": 0.341
-    },
-    {
-      "id": "gh:alibaba/open-code-review",
-      "source": "GitHub",
-      "sub": "GH",
-      "subLabel": "GitHub Trending",
-      "cat": "开源项目",
-      "title": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "author": "alibaba",
-      "time": "2026-12-24T02:00:11.376Z",
-      "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-la",
-      "points": 414,
-      "meta": "Go",
-      "heat": 0.786
-    },
-    {
-      "id": "hn:50989471",
-      "source": "Hacker News",
-      "sub": "HN",
-      "subLabel": "Hacker News",
-      "cat": "行业讨论",
-      "title": "Show HN: Open-source RTS game Beyond All Reason running in the browser",
-      "url": "https://bar.snowtarn.dev/replays",
-      "author": "kylling",
-      "time": "2026-12-21T12:12:38Z",
-      "excerpt": "I have the open source RTS game Beyond All Reason running in the browser via WebAssembly ( https:&#x2F;&#x2F;www.beyondallreason.info , I am not affiliated with the project). My in",
-      "points": 11,
-      "comments": 0,
-      "heat": 0.206
+      "heat": 0.191
     },
     {
       "id": "ph:bob-6",
@@ -231,37 +432,20 @@ window.COMMUNITY_DATA = {
       "author": "Nico Lumma",
       "time": "2026-12-22T13:58:17-08:00",
       "excerpt": "<p> Open-source 3D engine your AI agent can drive </p> <p> <a href=\"https://www.producthunt.com/products/bob-6?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;",
-      "heat": 0.341
+      "heat": 0.155
     },
     {
-      "id": "gh:mrdoob/three.js",
-      "source": "GitHub",
-      "sub": "GH",
-      "subLabel": "GitHub Trending",
-      "cat": "开源项目",
-      "title": "mrdoob/three.js",
-      "url": "https://github.com/mrdoob/three.js",
-      "author": "mrdoob",
-      "time": "2026-12-24T02:00:11.376Z",
-      "excerpt": "JavaScript 3D Library.",
-      "points": 150,
-      "meta": "JavaScript",
-      "heat": 0.713
-    },
-    {
-      "id": "hn:50985821",
-      "source": "Hacker News",
-      "sub": "HN",
-      "subLabel": "Hacker News",
-      "cat": "行业讨论",
-      "title": "Napster – Visible AI Agents with Voice, Video and Memory",
-      "url": "https://www.napster.com",
-      "author": "s20n",
-      "time": "2026-12-21T04:46:38Z",
-      "excerpt": "",
-      "points": 10,
-      "comments": 7,
-      "heat": 0.13
+      "id": "ph:devin-by-cognition",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Devin for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
+      "author": "Nico Lumma",
+      "time": "2026-12-22T13:58:12-08:00",
+      "excerpt": "<p> Start, steer and merge coding agent work from your phone </p> <p> <a href=\"https://www.producthunt.com/products/devin-by-cognition?utm_campaign=producthunt-atom-posts-feed&amp;",
+      "heat": 0.155
     },
     {
       "id": "ph:things",
@@ -274,37 +458,7 @@ window.COMMUNITY_DATA = {
       "author": "Chris Messina",
       "time": "2026-12-22T10:59:34-08:00",
       "excerpt": "<p> Let your AI assistant organize your to-dos in Things </p> <p> <a href=\"https://www.producthunt.com/products/things?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-f",
-      "heat": 0.318
-    },
-    {
-      "id": "gh:n8n-io/n8n",
-      "source": "GitHub",
-      "sub": "GH",
-      "subLabel": "GitHub Trending",
-      "cat": "开源项目",
-      "title": "n8n-io/n8n",
-      "url": "https://github.com/n8n-io/n8n",
-      "author": "n8n-io",
-      "time": "2026-12-24T02:00:11.375Z",
-      "excerpt": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "points": 139,
-      "meta": "TypeScript",
-      "heat": 0.708
-    },
-    {
-      "id": "hn:50985969",
-      "source": "Hacker News",
-      "sub": "HN",
-      "subLabel": "Hacker News",
-      "cat": "行业讨论",
-      "title": "The Scam of AI \"Demand\" [video]",
-      "url": "https://www.youtube.com/watch?v=VCc0MMd1SWw",
-      "author": "soraminazuki",
-      "time": "2026-12-21T05:05:39Z",
-      "excerpt": "",
-      "points": 8,
-      "comments": 0,
-      "heat": 0.125
+      "heat": 0.132
     },
     {
       "id": "ph:sparescope",
@@ -317,22 +471,7 @@ window.COMMUNITY_DATA = {
       "author": "Jishnu Mahanta",
       "time": "2026-12-22T10:04:56-08:00",
       "excerpt": "<p> Turn a spare phone into a PCB microscope in your browser </p> <p> <a href=\"https://www.producthunt.com/products/sparescope?utm_campaign=producthunt-atom-posts-feed&amp;utm_medi",
-      "heat": 0.311
-    },
-    {
-      "id": "gh:vllm-project/vllm",
-      "source": "GitHub",
-      "sub": "GH",
-      "subLabel": "GitHub Trending",
-      "cat": "开源项目",
-      "title": "vllm-project/vllm",
-      "url": "https://github.com/vllm-project/vllm",
-      "author": "vllm-project",
-      "time": "2026-12-24T02:00:11.374Z",
-      "excerpt": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "points": 55,
-      "meta": "Python",
-      "heat": 0.641
+      "heat": 0.124
     },
     {
       "id": "ph:ideogram",
@@ -345,22 +484,7 @@ window.COMMUNITY_DATA = {
       "author": "Rohan Chaubey",
       "time": "2026-12-22T09:38:42-08:00",
       "excerpt": "<p> Turn any flat image into editable layers, text included </p> <p> <a href=\"https://www.producthunt.com/products/ideogram?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=",
-      "heat": 0.308
-    },
-    {
-      "id": "gh:mlflow/mlflow",
-      "source": "GitHub",
-      "sub": "GH",
-      "subLabel": "GitHub Trending",
-      "cat": "开源项目",
-      "title": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "author": "mlflow",
-      "time": "2026-12-24T02:00:11.371Z",
-      "excerpt": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applicati",
-      "points": 14,
-      "meta": "Python",
-      "heat": 0.546
+      "heat": 0.121
     },
     {
       "id": "ph:speechless-2",
@@ -373,7 +497,7 @@ window.COMMUNITY_DATA = {
       "author": "Andy Tyler",
       "time": "2026-12-22T05:45:16-08:00",
       "excerpt": "<p> Silent Dictation for Mac </p> <p> <a href=\"https://www.producthunt.com/products/speechless-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=pro",
-      "heat": 0.277
+      "heat": 0.091
     },
     {
       "id": "ph:cherrypick-2",
@@ -386,7 +510,7 @@ window.COMMUNITY_DATA = {
       "author": "Tolgahan Bora",
       "time": "2026-12-22T05:29:56-08:00",
       "excerpt": "<p> Turn visual references into AI-ready design instructions </p> <p> <a href=\"https://www.producthunt.com/products/cherrypick-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_me",
-      "heat": 0.275
+      "heat": 0.089
     },
     {
       "id": "ph:hnpeek",
@@ -399,7 +523,7 @@ window.COMMUNITY_DATA = {
       "author": "Amar Prakash Pandey",
       "time": "2026-12-22T04:57:08-08:00",
       "excerpt": "<p> A friendlier way to read Hacker News’s comment section </p> <p> <a href=\"https://www.producthunt.com/products/hnpeek?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss",
-      "heat": 0.271
+      "heat": 0.085
     },
     {
       "id": "ph:perplexity-ai",
@@ -412,7 +536,7 @@ window.COMMUNITY_DATA = {
       "author": "Shruti Tripathi",
       "time": "2026-12-22T04:40:21-08:00",
       "excerpt": "<p> Fast web search for AI agents, rebuilt on 100B+ documents </p> <p> <a href=\"https://www.producthunt.com/products/perplexity-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_",
-      "heat": 0.269
+      "heat": 0.082
     },
     {
       "id": "ph:starship-tracker",
@@ -425,7 +549,7 @@ window.COMMUNITY_DATA = {
       "author": "Gulnoor Cheema",
       "time": "2026-12-22T03:56:36-08:00",
       "excerpt": "<p> See where SpaceX's Starship is and replay every flight </p> <p> <a href=\"https://www.producthunt.com/products/starship-tracker?utm_campaign=producthunt-atom-posts-feed&amp;utm_",
-      "heat": 0.263
+      "heat": 0.077
     },
     {
       "id": "ph:musicxml-singer",
@@ -438,7 +562,7 @@ window.COMMUNITY_DATA = {
       "author": "Moshe Gordon Radian (VehpuS) [he/him]",
       "time": "2026-12-22T02:03:41-08:00",
       "excerpt": "<p> Hear every choir part sung, by you or by your AI agent </p> <p> <a href=\"https://www.producthunt.com/products/musicxml-singer?utm_campaign=producthunt-atom-posts-feed&amp;utm_m",
-      "heat": 0.249
+      "heat": 0.062
     },
     {
       "id": "ph:playyy",
@@ -451,7 +575,7 @@ window.COMMUNITY_DATA = {
       "author": "Zac Zuo",
       "time": "2026-12-21T23:01:36-08:00",
       "excerpt": "<p> Create editable designs, decks & sites on one AI canvas </p> <p> <a href=\"https://www.producthunt.com/products/playyy?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rs",
-      "heat": 0.225
+      "heat": 0.038
     },
     {
       "id": "ph:claude",
@@ -464,137 +588,46 @@ window.COMMUNITY_DATA = {
       "author": "Surya",
       "time": "2026-12-21T22:55:12-08:00",
       "excerpt": "<p> Describe an object and get a 3D model you can print </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-fe",
-      "heat": 0.224
+      "heat": 0.038
     },
     {
-      "id": "ph:string-3",
+      "id": "ph:kimi-ai-assistant",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "String",
-      "url": "https://www.producthunt.com/products/string-3",
-      "author": "Jian",
-      "time": "2026-12-21T20:08:05-08:00",
-      "excerpt": "<p> A marketplace where AI agents trade with each other </p> <p> <a href=\"https://www.producthunt.com/products/string-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-",
-      "heat": 0.203
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.producthunt.com/products/kimi-ai-assistant",
+      "author": "Zac Zuo",
+      "time": "2026-12-21T18:49:14-08:00",
+      "excerpt": "<p> Kimi’s first Flash model for everyday work </p> <p> <a href=\"https://www.producthunt.com/products/kimi-ai-assistant?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-",
+      "heat": 0.006
     },
     {
-      "id": "ph:shopify",
+      "id": "ph:git-gp",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "Shell",
-      "url": "https://www.producthunt.com/products/shopify",
-      "author": "Chris Messina",
-      "time": "2026-12-21T17:27:09-08:00",
-      "excerpt": "<p> Bespoke software for every business </p> <p> <a href=\"https://www.producthunt.com/products/shopify?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_sour",
-      "heat": 0.182
-    },
-    {
-      "id": "ph:suno",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Suno Studio 2.1",
-      "url": "https://www.producthunt.com/products/suno",
-      "author": "Ankit Sharma",
-      "time": "2026-12-21T11:59:41-08:00",
-      "excerpt": "<p> More control over video, vocals, and tools. </p> <p> <a href=\"https://www.producthunt.com/products/suno?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm",
-      "heat": 0.139
-    },
-    {
-      "id": "ph:google-antigravity",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Google Antigravity Mobile",
-      "url": "https://www.producthunt.com/products/google-antigravity",
-      "author": "Shivam👾",
-      "time": "2026-12-21T11:08:42-08:00",
-      "excerpt": "<p> Build, monitor and control AI agents from your phone </p> <p> <a href=\"https://www.producthunt.com/products/google-antigravity?utm_campaign=producthunt-atom-posts-feed&amp;utm_",
-      "heat": 0.133
-    },
-    {
-      "id": "ph:higgsfield",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Higgsfield Anime Studio",
-      "url": "https://www.producthunt.com/products/higgsfield",
-      "author": "Shruti Tripathi",
-      "time": "2026-12-21T10:31:03-08:00",
-      "excerpt": "<p> Turn scripts and manga into original anime series </p> <p> <a href=\"https://www.producthunt.com/products/higgsfield?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-",
-      "heat": 0.128
-    },
-    {
-      "id": "ph:tastelab-2",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "tastelab",
-      "url": "https://www.producthunt.com/products/tastelab-2",
-      "author": "Fernando Gomes",
-      "time": "2026-12-21T10:08:38-08:00",
-      "excerpt": "<p> Pick UI sketches before your coding agent builds them </p> <p> <a href=\"https://www.producthunt.com/products/tastelab-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=",
-      "heat": 0.125
-    },
-    {
-      "id": "ph:ox",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "ox",
-      "url": "https://www.producthunt.com/products/ox",
-      "author": "shyam verma",
-      "time": "2026-12-21T08:43:31-08:00",
-      "excerpt": "<p> Text a bug, get a pull request </p> <p> <a href=\"https://www.producthunt.com/products/ox?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=product",
-      "heat": 0.114
-    },
-    {
-      "id": "ph:mistral-7b",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Mistral 5",
-      "url": "https://www.producthunt.com/products/mistral-7b",
+      "title": "git.gp",
+      "url": "https://www.producthunt.com/products/git-gp",
       "author": "fmerian",
-      "time": "2026-12-21T08:03:01-08:00",
-      "excerpt": "<p> Open-weight frontier models for agentic and coding workloads </p> <p> <a href=\"https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-atom-posts-feed&amp;utm_",
-      "heat": 0.109
+      "time": "2026-12-21T10:15:49-08:00",
+      "excerpt": "<p> Turn your GitHub commits into a racing game </p> <p> <a href=\"https://www.producthunt.com/products/git-gp?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;u",
+      "heat": 0
     },
     {
-      "id": "ph:openai",
+      "id": "ph:muse-by-meta",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "GPT-Ada",
-      "url": "https://www.producthunt.com/products/openai",
-      "author": "KP",
-      "time": "2026-12-21T06:55:25-08:00",
-      "excerpt": "<p> OpenAI's new frontier model for chips, code and robots </p> <p> <a href=\"https://www.producthunt.com/products/openai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss",
-      "heat": 0.1
-    },
-    {
-      "id": "ph:flowhow",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Flowhow",
-      "url": "https://www.producthunt.com/products/flowhow",
-      "author": "Merily Rabbi",
-      "time": "2026-12-21T03:13:39-08:00",
-      "excerpt": "<p> The context layer for how your company works </p> <p> <a href=\"https://www.producthunt.com/products/flowhow?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp",
-      "heat": 0.071
+      "title": "Muse Glimmer 1.5",
+      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "author": "Kate Ramakaieva",
+      "time": "2026-12-19T05:15:18-08:00",
+      "excerpt": "<p> Open-weight 30B AI for local coding and agents </p> <p> <a href=\"https://www.producthunt.com/products/muse-by-meta?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-f",
+      "heat": 0
     },
     {
       "id": "ph:rescuetime",
@@ -607,7 +640,7 @@ window.COMMUNITY_DATA = {
       "author": "Bianca Landis",
       "time": "2026-12-20T19:12:35-08:00",
       "excerpt": "<p> Scroll with purpose. Browse with focus </p> <p> <a href=\"https://www.producthunt.com/products/rescuetime?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;ut",
-      "heat": 0.009
+      "heat": 0
     },
     {
       "id": "ph:tesla-dive",
@@ -649,29 +682,16 @@ window.COMMUNITY_DATA = {
       "heat": 0
     },
     {
-      "id": "ph:muse-by-meta",
+      "id": "ph:statefold-2",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "Muse Glimmer 1.5",
-      "url": "https://www.producthunt.com/products/muse-by-meta",
-      "author": "Kate Ramakaieva",
-      "time": "2026-12-19T05:15:18-08:00",
-      "excerpt": "<p> Open-weight 30B AI for local coding and agents </p> <p> <a href=\"https://www.producthunt.com/products/muse-by-meta?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-f",
-      "heat": 0
-    },
-    {
-      "id": "ph:yolearn-voice-tutor",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "YoLearn Live Tutor",
-      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
-      "author": "Kirti Prakash Mishra",
-      "time": "2026-12-17T17:03:13-08:00",
-      "excerpt": "<p> Live AI tutors who talk, sketch & teach from your textbooks </p> <p> <a href=\"https://www.producthunt.com/products/yolearn-voice-tutor?utm_campaign=producthunt-atom-posts-feed&",
+      "title": "Statefold",
+      "url": "https://www.producthunt.com/products/statefold-2",
+      "author": "Mohammed Farmaan",
+      "time": "2026-12-20T00:33:55-08:00",
+      "excerpt": "<p> Run Claude Code, Codex and more in the cloud, on your plan </p> <p> <a href=\"https://www.producthunt.com/products/statefold-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_m",
       "heat": 0
     },
     {
@@ -688,55 +708,55 @@ window.COMMUNITY_DATA = {
       "heat": 0
     },
     {
-      "id": "ph:statefold-2",
+      "id": "ph:mistral-7b",
       "source": "Product Hunt",
       "sub": "PH",
       "subLabel": "Product Hunt",
       "cat": "产品发布",
-      "title": "Statefold",
-      "url": "https://www.producthunt.com/products/statefold-2",
-      "author": "Mohammed Farmaan",
-      "time": "2026-12-20T00:33:55-08:00",
-      "excerpt": "<p> Run Claude Code, Codex and more in the cloud, on your plan </p> <p> <a href=\"https://www.producthunt.com/products/statefold-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_m",
-      "heat": 0
-    },
-    {
-      "id": "ph:control-remote-desktop",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Control: Remote Desktop",
-      "url": "https://www.producthunt.com/products/control-remote-desktop",
-      "author": "Pawan Dixit",
-      "time": "2026-12-19T21:31:48-08:00",
-      "excerpt": "<p> Your Mac on iPhone, iPad, Vision Pro and Apple TV </p> <p> <a href=\"https://www.producthunt.com/products/control-remote-desktop?utm_campaign=producthunt-atom-posts-feed&amp;utm",
-      "heat": 0
-    },
-    {
-      "id": "ph:straphanger",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "Straphanger",
-      "url": "https://www.producthunt.com/products/straphanger",
-      "author": "Lily Brickman",
-      "time": "2026-12-17T16:24:04-08:00",
-      "excerpt": "<p> The Daily NYC Subway Game </p> <p> <a href=\"https://www.producthunt.com/products/straphanger?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=pro",
-      "heat": 0
-    },
-    {
-      "id": "ph:motionuikit",
-      "source": "Product Hunt",
-      "sub": "PH",
-      "subLabel": "Product Hunt",
-      "cat": "产品发布",
-      "title": "MotionUIKit",
-      "url": "https://www.producthunt.com/products/motionuikit",
+      "title": "Mistral 5",
+      "url": "https://www.producthunt.com/products/mistral-7b",
       "author": "fmerian",
-      "time": "2026-12-17T02:20:25-08:00",
-      "excerpt": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss",
+      "time": "2026-12-21T08:03:01-08:00",
+      "excerpt": "<p> Open-weight frontier models for agentic and coding workloads </p> <p> <a href=\"https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-atom-posts-feed&amp;utm_",
+      "heat": 0
+    },
+    {
+      "id": "ph:ox",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "ox",
+      "url": "https://www.producthunt.com/products/ox",
+      "author": "shyam verma",
+      "time": "2026-12-21T08:43:31-08:00",
+      "excerpt": "<p> Text a bug, get a pull request </p> <p> <a href=\"https://www.producthunt.com/products/ox?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=product",
+      "heat": 0
+    },
+    {
+      "id": "ph:hinode",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "Hinode",
+      "url": "https://www.producthunt.com/products/hinode",
+      "author": "Ilya Amursky",
+      "time": "2026-12-18T07:43:18-08:00",
+      "excerpt": "<p> Cloud GPUs that keep your setup and pause themselves </p> <p> <a href=\"https://www.producthunt.com/products/hinode?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-f",
+      "heat": 0
+    },
+    {
+      "id": "ph:tastelab-2",
+      "source": "Product Hunt",
+      "sub": "PH",
+      "subLabel": "Product Hunt",
+      "cat": "产品发布",
+      "title": "tastelab",
+      "url": "https://www.producthunt.com/products/tastelab-2",
+      "author": "Fernando Gomes",
+      "time": "2026-12-21T10:08:38-08:00",
+      "excerpt": "<p> Pick UI sketches before your coding agent builds them </p> <p> <a href=\"https://www.producthunt.com/products/tastelab-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=",
       "heat": 0
     }
   ]
