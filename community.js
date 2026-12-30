@@ -1,10 +1,10 @@
 /* 由 scripts/fetch-community.mjs 自动生成，请勿手改。
-   抓取时间 2026-12-29T02:02:10.536Z   共 51 条 */
+   抓取时间 2026-12-30T02:01:08.345Z   共 51 条 */
 window.COMMUNITY_DATA = {
   "site": {
     "title": "社区热帖",
     "desc": "Reddit / Hacker News / Product Hunt / GitHub 上 AI 创作圈的真实讨论",
-    "fetched": "2026-12-29T02:02:10.536Z",
+    "fetched": "2026-12-30T02:01:08.345Z",
     "count": 51,
     "byCat": {
       "开源项目": 9,
@@ -46,7 +46,7 @@ window.COMMUNITY_DATA = {
       "excerpt": "",
       "points": 110,
       "comments": 10,
-      "heat": 0.463
+      "heat": 0.23
     },
     {
       "id": "ph:tower-of-hn",
@@ -59,7 +59,7 @@ window.COMMUNITY_DATA = {
       "author": "Rounak Datta",
       "time": "2026-12-26T21:57:05-08:00",
       "excerpt": "<p> Walk into Hacker News and hear the comments out loud </p> <p> <a href=\"https://www.producthunt.com/products/tower-of-hn?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=",
-      "heat": 0.217
+      "heat": 0.031
     },
     {
       "id": "gh:Panniantong/Agent-Reach",
@@ -89,7 +89,7 @@ window.COMMUNITY_DATA = {
       "excerpt": "",
       "points": 26,
       "comments": 5,
-      "heat": 0.446
+      "heat": 0.213
     },
     {
       "id": "ph:blood-browser",
@@ -102,7 +102,7 @@ window.COMMUNITY_DATA = {
       "author": "Yahia Bakour",
       "time": "2026-12-26T20:13:34-08:00",
       "excerpt": "<p> A 26 MB headless browser written from scratch in Blood </p> <p> <a href=\"https://www.producthunt.com/products/blood-browser?utm_campaign=producthunt-atom-posts-feed&amp;utm_med",
-      "heat": 0.204
+      "heat": 0.017
     },
     {
       "id": "gh:opendatalab/MinerU",
@@ -132,7 +132,7 @@ window.COMMUNITY_DATA = {
       "excerpt": "Thread for 2026: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46385197 Thread for 2025: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=42509408 Thread for 2024: https:&",
       "points": 59,
       "comments": 67,
-      "heat": 0.377
+      "heat": 0.178
     },
     {
       "id": "ph:learning-loop-lab",
@@ -145,7 +145,7 @@ window.COMMUNITY_DATA = {
       "author": "Nguyen Anh Duc",
       "time": "2026-12-26T10:28:51-08:00",
       "excerpt": "<p> AI with moving diagrams </p> <p> <a href=\"https://www.producthunt.com/products/learning-loop-lab?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source",
-      "heat": 0.128
+      "heat": 0
     },
     {
       "id": "gh:0x0funky/agent-sprite-forge",
@@ -175,7 +175,7 @@ window.COMMUNITY_DATA = {
       "excerpt": "",
       "points": 7,
       "comments": 0,
-      "heat": 0.309
+      "heat": 0.09
     },
     {
       "id": "ph:whatthefuck-in",
@@ -188,7 +188,7 @@ window.COMMUNITY_DATA = {
       "author": "Jenil Bhalala",
       "time": "2026-12-26T08:46:28-08:00",
       "excerpt": "<p> Everyday things, cut in half. A new chart every day. </p> <p> <a href=\"https://www.producthunt.com/products/whatthefuck-in?utm_campaign=producthunt-atom-posts-feed&amp;utm_medi",
-      "heat": 0.115
+      "heat": 0
     },
     {
       "id": "gh:google-gemini/demolab",
@@ -218,7 +218,7 @@ window.COMMUNITY_DATA = {
       "excerpt": "",
       "points": 7,
       "comments": 0,
-      "heat": 0.265
+      "heat": 0.09
     },
     {
       "id": "ph:traversal-remote-desktop",
@@ -231,7 +231,7 @@ window.COMMUNITY_DATA = {
       "author": "nicholas",
       "time": "2026-12-26T08:39:03-08:00",
       "excerpt": "<p> Remote Desktop for Mac on iPhone </p> <p> <a href=\"https://www.producthunt.com/products/traversal-remote-desktop?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-fee",
-      "heat": 0.114
+      "heat": 0
     },
     {
       "id": "gh:yushui2022/Moltskin-Browser",
@@ -261,7 +261,7 @@ window.COMMUNITY_DATA = {
       "excerpt": "Exactly a year ago today, I first introduced witr to the world via Show HN. What followed in the year is beyond anything I had imagined. witr was created around a simple idea, to a",
       "points": 7,
       "comments": 1,
-      "heat": 0.227
+      "heat": 0.09
     },
     {
       "id": "ph:reverse-api-engineer",
@@ -274,7 +274,7 @@ window.COMMUNITY_DATA = {
       "author": "Nico Lumma",
       "time": "2026-12-26T00:41:59-08:00",
       "excerpt": "<p> Turn websites into typed API clients </p> <p> <a href=\"https://www.producthunt.com/products/reverse-api-engineer?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-fee",
-      "heat": 0.052
+      "heat": 0
     },
     {
       "id": "gh:openai/whisper",
@@ -304,7 +304,7 @@ window.COMMUNITY_DATA = {
       "excerpt": "My YouTube algorithm has always had a good smattering of engineering, science, and history content, but lately that genre of videos has been completely taken over by AI-generated s",
       "points": 7,
       "comments": 1,
-      "heat": 0.11
+      "heat": 0.09
     },
     {
       "id": "ph:t3-code",
@@ -317,7 +317,7 @@ window.COMMUNITY_DATA = {
       "author": "Nico Lumma",
       "time": "2026-12-26T00:41:55-08:00",
       "excerpt": "<p> Run all your coding agents from one open source app </p> <p> <a href=\"https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-f",
-      "heat": 0.052
+      "heat": 0
     },
     {
       "id": "gh:agegr/pi-web",
@@ -345,7 +345,7 @@ window.COMMUNITY_DATA = {
       "author": "Illia Ovcharenko",
       "time": "2026-12-26T00:33:41-08:00",
       "excerpt": "<p> Watch a small robot learn to walk, live in your browser </p> <p> <a href=\"https://www.producthunt.com/products/kineforge-walker?utm_campaign=producthunt-atom-posts-feed&amp;utm",
-      "heat": 0.051
+      "heat": 0
     },
     {
       "id": "gh:lusor-ai/lusor",
@@ -373,7 +373,7 @@ window.COMMUNITY_DATA = {
       "author": "Shivam👾",
       "time": "2026-12-26T00:17:42-08:00",
       "excerpt": "<p> Create realistic AI voices from a simple text description </p> <p> <a href=\"https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-atom-posts-feed&amp;utm_med",
-      "heat": 0.049
+      "heat": 0
     },
     {
       "id": "ph:stitch-by-google",
